@@ -1,0 +1,64 @@
+/* 
+  Localizable.strings
+  Signature
+
+  Created by Вадим Игнатенко on 22.09.25.
+  
+*/
+
+
+/* Japanese */
+"latest_files" = "最新のファイル";
+"add_new" = "新規追加";
+"tab_to_add_file" = "タップしてファイルを追加";
+"choose_option" = "オプションを選択";
+
+"scan_document" = "書類をスキャン";
+"select_from_files" = "ファイルから選択";
+"gallery" = "ギャラリー";
+"create_signature" = "署名を作成";
+"save" = "保存";
+"cancel" = "キャンセル";
+
+"add_file" = "ファイルを追加";
+"preview" = "プレビュー";
+
+"stamp" = "スタンプ";
+
+"signature" = "署名";
+"write_your" = "署名を入力";
+
+"see_all" = "すべて表示";
+"quick_action" = "クイックアクション";
+"initials" = "イニシャル";
+"compress" = "圧縮";
+
+"stamp_subtitle" = "スタンプを簡単に文書に追加";
+"signature_subtitle" = "文書に署名を簡単に追加";
+"initials_subtitle" = "カスタムイニシャルをすぐに生成";
+"ocr_subtitle" = "スキャンしたページを編集可能なテキストに変換";
+"compress_subtitle" = "品質を落とさずにファイルサイズを削減";
+
+"create_initials" = "イニシャルを作成";
+"add_signature" = "署名を追加";
+"delete" = "削除";
+"start_scanning_documents" = "書類のスキャンを開始";
+
+"settings_privacy" = "プライバシーとセキュリティ";
+"settings_terms" = "利用規約";
+"settings_rate" = "評価する";
+"settings_support" = "サポート";
+
+"sign_documents" = "文書に署名";
+"sign_documents_subtitle" = "数秒で署名を作成し、任意の文書に追加";
+
+"users_choice" = "ユーザーの選択";
+"users_choice_subtitle" = "必要な機能だけを選んでアプリを自分好みに";
+
+"scan_and_sign" = "スキャンして署名";
+"scan_and_sign_subtitle" = "紙の文書をすばやくスキャンしてデジタル署名";
+
+"continue" = "続行";
+"terms_of_use" = "利用規約";
+"privacy_policy" = "プライバシーポリシー";
+"restore" = "復元";

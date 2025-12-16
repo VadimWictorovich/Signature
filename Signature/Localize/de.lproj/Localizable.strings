@@ -1,0 +1,64 @@
+/* 
+  Localizable.strings
+  Signature
+
+  Created by Вадим Игнатенко on 22.09.25.
+  
+*/
+
+
+/* German */
+"latest_files" = "Neueste Dateien";
+"add_new" = "Neu hinzufügen";
+"tab_to_add_file" = "Tippen, um eine Datei hinzuzufügen";
+"choose_option" = "Option wählen";
+
+"scan_document" = "Dokument scannen";
+"select_from_files" = "Aus Dateien auswählen";
+"gallery" = "Galerie";
+"create_signature" = "Signatur erstellen";
+"save" = "Speichern";
+"cancel" = "Abbrechen";
+
+"add_file" = "Datei hinzufügen";
+"preview" = "Vorschau";
+
+"stamp" = "Stempel";
+
+"signature" = "Signatur";
+"write_your" = "Unterschrift eingeben";
+
+"see_all" = "Alle anzeigen";
+"quick_action" = "Schnellaktion";
+"initials" = "Initialen";
+"compress" = "Komprimieren";
+
+"stamp_subtitle" = "Fügen Sie Ihren Dokumenten einfach Stempel hinzu";
+"signature_subtitle" = "Fügen Sie Ihren Dokumenten einfach eine Signatur hinzu";
+"initials_subtitle" = "Erstellen Sie individuelle Initialen im Handumdrehen";
+"ocr_subtitle" = "Gescannten Seiten in bearbeitbaren Text umwandeln";
+"compress_subtitle" = "Dateigröße ohne Qualitätsverlust reduzieren";
+
+"create_initials" = "Initialen erstellen";
+"add_signature" = "Signatur hinzufügen";
+"delete" = "Löschen";
+"start_scanning_documents" = "Beginnen Sie mit dem Scannen von Dokumenten";
+
+"settings_privacy" = "Datenschutz & Sicherheit";
+"settings_terms" = "Nutzungsbedingungen";
+"settings_rate" = "Bewerten Sie uns";
+"settings_support" = "Support";
+
+"sign_documents" = "Dokumente signieren";
+"sign_documents_subtitle" = "Erstellen Sie in Sekunden eine Signatur und fügen Sie sie jedem Dokument hinzu";
+
+"users_choice" = "Wahl des Nutzers";
+"users_choice_subtitle" = "Passen Sie die App nach Ihren Wünschen an — wählen Sie nur, was Sie brauchen";
+
+"scan_and_sign" = "Scannen und signieren";
+"scan_and_sign_subtitle" = "Papierdokumente schnell scannen und digital signieren";
+
+"continue" = "Weiter";
+"terms_of_use" = "Nutzungsbedingungen";
+"privacy_policy" = "Datenschutzrichtlinie";
+"restore" = "Wiederherstellen";

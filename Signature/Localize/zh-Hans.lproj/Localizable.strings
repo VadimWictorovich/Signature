@@ -1,0 +1,64 @@
+/* 
+  Localizable.strings
+  Signature
+
+  Created by Вадим Игнатенко on 22.09.25.
+  
+*/
+
+
+/* Simplified Chinese (zh-Hans) */
+"latest_files" = "最新文件";
+"add_new" = "新增";
+"tab_to_add_file" = "点按以添加文件";
+"choose_option" = "选择选项";
+
+"scan_document" = "扫描文档";
+"select_from_files" = "从文件中选择";
+"gallery" = "图库";
+"create_signature" = "创建签名";
+"save" = "保存";
+"cancel" = "取消";
+
+"add_file" = "添加文件";
+"preview" = "预览";
+
+"stamp" = "印章";
+
+"signature" = "签名";
+"write_your" = "输入您的签名";
+
+"see_all" = "查看全部";
+"quick_action" = "快速操作";
+"initials" = "首字母";
+"compress" = "压缩";
+
+"stamp_subtitle" = "轻松将印章添加到文档";
+"signature_subtitle" = "轻松将签名添加到文档";
+"initials_subtitle" = "即时生成自定义首字母";
+"ocr_subtitle" = "将扫描页转换为可编辑文本";
+"compress_subtitle" = "在不降低质量的情况下减小文件大小";
+
+"create_initials" = "创建首字母";
+"add_signature" = "添加签名";
+"delete" = "删除";
+"start_scanning_documents" = "开始扫描文档";
+
+"settings_privacy" = "隐私与安全";
+"settings_terms" = "服务条款";
+"settings_rate" = "为我们评分";
+"settings_support" = "支持";
+
+"sign_documents" = "签署文档";
+"sign_documents_subtitle" = "几秒钟内创建签名并添加到任何文档";
+
+"users_choice" = "用户之选";
+"users_choice_subtitle" = "按你的方式自定义应用——只保留你需要的功能";
+
+"scan_and_sign" = "扫描并签署";
+"scan_and_sign_subtitle" = "快速扫描纸质文档并进行数字签名";
+
+"continue" = "继续";
+"terms_of_use" = "使用条款";
+"privacy_policy" = "隐私政策";
+"restore" = "恢复";

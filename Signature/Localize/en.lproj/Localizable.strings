@@ -1,0 +1,84 @@
+/* 
+  Localizable.strings
+  Signature
+
+  Created by Вадим Игнатенко on 22.09.25.
+  
+*/
+
+
+// MARK: Latest files
+
+"latest_files" = "Latest files";
+"add_new" = "Add new";
+"tab_to_add_file" = "Tab to Add File";
+"choose_option" = "Choose option";
+
+// menu
+"scan_document" = "Scan Document";
+"select_from_files" = "Select From Files";
+"gallery" = "Gallery";
+"create_signature" = "Create Signature";
+"save" = "Save";
+"cancel" = "Cancel";
+
+// Preview
+"add_file" = "Add file";
+"preview" = "Preview";
+
+// Stamp scene
+"stamp" = "Stamp";
+
+// Signature scene
+"signature" = "Signature";
+"create_signature" = "Create Signature";
+"write_your" = "Write your signature";
+
+// Home scene
+"see_all" = "See all";
+"quick_action" = "Quick Action";
+"initials" = "Initials";
+"compress" = "Compress";
+
+// quick actions
+"stamp_subtitle" = "Add stamps to your documents ease";
+"signature_subtitle" = "Add signature to your documents ease";
+"initials_subtitle" = "Generate a custom initials instantly";
+"ocr_subtitle" = "Convert scan pages into editable text";
+"compress_subtitle" = "Reduce file without losing quality";
+
+// Create Initials
+"create_initials" = "Create Initials";
+"add_signature" = "Add Signature";
+"delete" = "Delete";
+"start_scanning_documents" = "Start scanning documents";
+
+// Settings
+"settings_privacy" = "Privacy & Security";
+"settings_terms" = "Terms of Service";
+"settings_rate" = "Rate Us";
+"settings_support" = "Support";
+
+
+// Onboarding scene
+"sign_documents" = "Sign documents";
+"sign_documents_subtitle" = "Create a signature in seconds and add it to any document";
+
+"users_choice" = "Users Choice";
+"users_choice_subtitle" = "Customize the app your way — pick only what you need";
+
+"scan_and_sign" = "Scan and sign";
+"scan_and_sign_subtitle" = "Quickly scan paper documents and sign them digitally";
+
+"continue" = "Continue";
+"terms_of_use" = "Terms of Use";
+"privacy_policy" = "Privacy Policy";
+"restore" = "Restore";
+
+"free_trial" = "Free Trial Enabled";
+
+"3_day_free" = "3 day Free";
+"try_3_day" = "Try 3 Day Free Trial";
+
+"annual_plan" = "Annual plan";
+"weekly_plan" = "Weekly plan";

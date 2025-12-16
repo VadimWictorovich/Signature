@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "share_with.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "photoDeleted.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

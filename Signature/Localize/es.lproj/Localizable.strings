@@ -1,0 +1,64 @@
+/* 
+  Localizable.strings
+  Signature
+
+  Created by Вадим Игнатенко on 22.09.25.
+  
+*/
+
+
+/* Spanish */
+"latest_files" = "Archivos recientes";
+"add_new" = "Añadir nuevo";
+"tab_to_add_file" = "Toque para agregar un archivo";
+"choose_option" = "Elige una opción";
+
+"scan_document" = "Escanear documento";
+"select_from_files" = "Seleccionar desde Archivos";
+"gallery" = "Galería";
+"create_signature" = "Crear firma";
+"save" = "Guardar";
+"cancel" = "Cancelar";
+
+"add_file" = "Añadir archivo";
+"preview" = "Vista previa";
+
+"stamp" = "Sello";
+
+"signature" = "Firma";
+"write_your" = "Escribe tu firma";
+
+"see_all" = "Ver todo";
+"quick_action" = "Acción rápida";
+"initials" = "Iniciales";
+"compress" = "Comprimir";
+
+"stamp_subtitle" = "Añade sellos a tus documentos fácilmente";
+"signature_subtitle" = "Añade una firma a tus documentos fácilmente";
+"initials_subtitle" = "Genera iniciales personalizadas al instante";
+"ocr_subtitle" = "Convierte páginas escaneadas en texto editable";
+"compress_subtitle" = "Reduce el tamaño del archivo sin perder calidad";
+
+"create_initials" = "Crear iniciales";
+"add_signature" = "Agregar firma";
+"delete" = "Eliminar";
+"start_scanning_documents" = "Comienza a escanear documentos";
+
+"settings_privacy" = "Privacidad y seguridad";
+"settings_terms" = "Términos del servicio";
+"settings_rate" = "Califícanos";
+"settings_support" = "Soporte";
+
+"sign_documents" = "Firmar documentos";
+"sign_documents_subtitle" = "Crea una firma en segundos y añádela a cualquier documento";
+
+"users_choice" = "Elección del usuario";
+"users_choice_subtitle" = "Personaliza la app a tu manera — elige solo lo que necesitas";
+
+"scan_and_sign" = "Escanear y firmar";
+"scan_and_sign_subtitle" = "Escanea rápidamente documentos en papel y fírmarlos digitalmente";
+
+"continue" = "Continuar";
+"terms_of_use" = "Términos de uso";
+"privacy_policy" = "Política de privacidad";
+"restore" = "Restaurar";

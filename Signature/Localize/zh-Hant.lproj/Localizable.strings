@@ -1,0 +1,64 @@
+/* 
+  Localizable.strings
+  Signature
+
+  Created by Вадим Игнатенко on 22.09.25.
+  
+*/
+
+
+/* Traditional Chinese (zh-Hant) */
+"latest_files" = "最新檔案";
+"add_new" = "新增";
+"tab_to_add_file" = "點按以新增檔案";
+"choose_option" = "選擇選項";
+
+"scan_document" = "掃描文件";
+"select_from_files" = "從檔案選擇";
+"gallery" = "相簿";
+"create_signature" = "建立簽名";
+"save" = "儲存";
+"cancel" = "取消";
+
+"add_file" = "新增檔案";
+"preview" = "預覽";
+
+"stamp" = "印章";
+
+"signature" = "簽名";
+"write_your" = "輸入你的簽名";
+
+"see_all" = "查看全部";
+"quick_action" = "快速操作";
+"initials" = "首字母";
+"compress" = "壓縮";
+
+"stamp_subtitle" = "輕鬆將印章加入文件";
+"signature_subtitle" = "輕鬆將簽名加入文件";
+"initials_subtitle" = "立即產生自訂首字母";
+"ocr_subtitle" = "將掃描頁轉換為可編輯文字";
+"compress_subtitle" = "在不降低品質的情況下減少檔案大小";
+
+"create_initials" = "建立首字母";
+"add_signature" = "新增簽名";
+"delete" = "刪除";
+"start_scanning_documents" = "開始掃描文件";
+
+"settings_privacy" = "隱私與安全";
+"settings_terms" = "服務條款";
+"settings_rate" = "為我們評分";
+"settings_support" = "支援";
+
+"sign_documents" = "簽署文件";
+"sign_documents_subtitle" = "幾秒內建立簽名並加入任何文件";
+
+"users_choice" = "使用者之選";
+"users_choice_subtitle" = "依你的需求自訂 App——只選你需要的功能";
+
+"scan_and_sign" = "掃描並簽署";
+"scan_and_sign_subtitle" = "快速掃描紙本文件並以數位方式簽署";
+
+"continue" = "繼續";
+"terms_of_use" = "使用條款";
+"privacy_policy" = "隱私權政策";
+"restore" = "恢復";

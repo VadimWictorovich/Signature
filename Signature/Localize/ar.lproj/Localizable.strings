@@ -1,0 +1,64 @@
+/* 
+  Localizable.strings
+  Signature
+
+  Created by Вадим Игнатенко on 22.09.25.
+  
+*/
+
+
+/* Arabic */
+"latest_files" = "أحدث الملفات";
+"add_new" = "إضافة جديد";
+"tab_to_add_file" = "اضغط لإضافة ملف";
+"choose_option" = "اختر خيارًا";
+
+"scan_document" = "مسح المستند ضوئيًا";
+"select_from_files" = "اختيار من الملفات";
+"gallery" = "المعرض";
+"create_signature" = "إنشاء توقيع";
+"save" = "حفظ";
+"cancel" = "إلغاء";
+
+"add_file" = "إضافة ملف";
+"preview" = "معاينة";
+
+"stamp" = "ختم";
+
+"signature" = "توقيع";
+"write_your" = "اكتب توقيعك";
+
+"see_all" = "عرض الكل";
+"quick_action" = "إجراء سريع";
+"initials" = "الأحرف الأولى";
+"compress" = "ضغط";
+
+"stamp_subtitle" = "أضف الأختام إلى مستنداتك بسهولة";
+"signature_subtitle" = "أضف توقيعًا إلى مستنداتك بسهولة";
+"initials_subtitle" = "أنشئ أحرفًا أولى مخصّصة فورًا";
+"ocr_subtitle" = "حوّل الصفحات الممسوحة إلى نص قابل للتحرير";
+"compress_subtitle" = "قلّل حجم الملف دون فقدان الجودة";
+
+"create_initials" = "إنشاء أحرف أولى";
+"add_signature" = "إضافة توقيع";
+"delete" = "حذف";
+"start_scanning_documents" = "ابدأ مسح المستندات";
+
+"settings_privacy" = "الخصوصية والأمان";
+"settings_terms" = "شروط الخدمة";
+"settings_rate" = "قيّمنا";
+"settings_support" = "الدعم";
+
+"sign_documents" = "توقيع المستندات";
+"sign_documents_subtitle" = "أنشئ توقيعًا في ثوانٍ وأضِفه إلى أي مستند";
+
+"users_choice" = "اختيار المستخدم";
+"users_choice_subtitle" = "خصّص التطبيق بطريقتك — اختر فقط ما تحتاجه";
+
+"scan_and_sign" = "امسح ووقّع";
+"scan_and_sign_subtitle" = "امسح مستندات ورقية بسرعة ووقّعها رقميًا";
+
+"continue" = "متابعة";
+"terms_of_use" = "شروط الاستخدام";
+"privacy_policy" = "سياسة الخصوصية";
+"restore" = "استعادة";

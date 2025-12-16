@@ -1,0 +1,64 @@
+/* 
+  Localizable.strings
+  Signature
+
+  Created by Вадим Игнатенко on 22.09.25.
+  
+*/
+
+
+/* Portuguese (Brazil) */
+"latest_files" = "Arquivos recentes";
+"add_new" = "Adicionar novo";
+"tab_to_add_file" = "Toque para adicionar um arquivo";
+"choose_option" = "Escolha uma opção";
+
+"scan_document" = "Digitalizar documento";
+"select_from_files" = "Selecionar em Arquivos";
+"gallery" = "Galeria";
+"create_signature" = "Criar assinatura";
+"save" = "Salvar";
+"cancel" = "Cancelar";
+
+"add_file" = "Adicionar arquivo";
+"preview" = "Visualização";
+
+"stamp" = "Carimbo";
+
+"signature" = "Assinatura";
+"write_your" = "Escreva sua assinatura";
+
+"see_all" = "Ver tudo";
+"quick_action" = "Ação rápida";
+"initials" = "Iniciais";
+"compress" = "Comprimir";
+
+"stamp_subtitle" = "Adicione carimbos aos seus documentos com facilidade";
+"signature_subtitle" = "Adicione uma assinatura aos seus documentos com facilidade";
+"initials_subtitle" = "Gere iniciais personalizadas instantaneamente";
+"ocr_subtitle" = "Converta páginas digitalizadas em texto editável";
+"compress_subtitle" = "Reduza o tamanho do arquivo sem perder qualidade";
+
+"create_initials" = "Criar iniciais";
+"add_signature" = "Adicionar assinatura";
+"delete" = "Excluir";
+"start_scanning_documents" = "Comece a digitalizar documentos";
+
+"settings_privacy" = "Privacidade e segurança";
+"settings_terms" = "Termos de serviço";
+"settings_rate" = "Avalie-nos";
+"settings_support" = "Suporte";
+
+"sign_documents" = "Assinar documentos";
+"sign_documents_subtitle" = "Crie uma assinatura em segundos e adicione-a a qualquer documento";
+
+"users_choice" = "Escolha do usuário";
+"users_choice_subtitle" = "Personalize o app do seu jeito — escolha apenas o que precisa";
+
+"scan_and_sign" = "Digitalize e assine";
+"scan_and_sign_subtitle" = "Digitalize rapidamente documentos em papel e assine-os digitalmente";
+
+"continue" = "Continuar";
+"terms_of_use" = "Termos de uso";
+"privacy_policy" = "Política de privacidade";
+"restore" = "Restaurar";

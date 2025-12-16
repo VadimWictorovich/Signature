@@ -1,0 +1,64 @@
+/* 
+  Localizable.strings
+  Signature
+
+  Created by Вадим Игнатенко on 22.09.25.
+  
+*/
+
+
+/* French */
+"latest_files" = "Fichiers récents";
+"add_new" = "Ajouter un nouveau";
+"tab_to_add_file" = "Touchez pour ajouter un fichier";
+"choose_option" = "Choisissez une option";
+
+"scan_document" = "Scanner le document";
+"select_from_files" = "Sélectionner dans Fichiers";
+"gallery" = "Galerie";
+"create_signature" = "Créer une signature";
+"save" = "Enregistrer";
+"cancel" = "Annuler";
+
+"add_file" = "Ajouter un fichier";
+"preview" = "Aperçu";
+
+"stamp" = "Tampon";
+
+"signature" = "Signature";
+"write_your" = "Écrivez votre signature";
+
+"see_all" = "Tout voir";
+"quick_action" = "Action rapide";
+"initials" = "Initiales";
+"compress" = "Compresser";
+
+"stamp_subtitle" = "Ajoutez des tampons à vos documents facilement";
+"signature_subtitle" = "Ajoutez une signature à vos documents facilement";
+"initials_subtitle" = "Générez des initiales personnalisées instantanément";
+"ocr_subtitle" = "Convertissez des pages scannées en texte modifiable";
+"compress_subtitle" = "Réduisez la taille du fichier sans perte de qualité";
+
+"create_initials" = "Créer des initiales";
+"add_signature" = "Ajouter une signature";
+"delete" = "Supprimer";
+"start_scanning_documents" = "Commencez à scanner des documents";
+
+"settings_privacy" = "Confidentialité et sécurité";
+"settings_terms" = "Conditions d’utilisation";
+"settings_rate" = "Notez-nous";
+"settings_support" = "Assistance";
+
+"sign_documents" = "Signez des documents";
+"sign_documents_subtitle" = "Créez une signature en quelques secondes et ajoutez-la à n’importe quel document";
+
+"users_choice" = "Choix de l’utilisateur";
+"users_choice_subtitle" = "Personnalisez l’app à votre façon — choisissez seulement ce dont vous avez besoin";
+
+"scan_and_sign" = "Scannez et signez";
+"scan_and_sign_subtitle" = "Scannez rapidement des documents papier et signez-les numériquement";
+
+"continue" = "Continuer";
+"terms_of_use" = "Conditions d’utilisation";
+"privacy_policy" = "Politique de confidentialité";
+"restore" = "Restaurer";
